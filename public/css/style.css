@@ -1,0 +1,145 @@
+html,body{
+    height:100%;
+}
+body{
+    background-color: #EEF0EB !important;
+    font-family: "Plus Jakarta Sans" ,sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.card{
+    background-color:#EEF0EB !important;
+}
+
+.main-content{
+    flex:1;
+}
+
+
+.navbar{
+    height:5rem;
+    background-color: #EEF0EB;
+}
+.mdi{
+    color:#001A23;
+    font-size: 3rem;
+}
+ .nav-link{
+    color: #735751 !important;
+ } 
+
+ /* Footer */
+ .f-info{
+    background-color: #001A23;
+    color: white;
+ }
+ .f-info-links a{
+    text-decoration: none;
+    color: black;
+      
+ }    
+ .f-info-links a:hover{
+    text-decoration: underline;
+      
+ }    
+
+ .f-info-links,
+ .f-info-socials,.f-info-brand{
+    width: 100%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+
+ }
+ .f-info-socials i{
+    font-size: 1.3rem;
+   
+    margin-right: 1rem;
+ }
+ .f-info{
+    height: 8rem;
+    text-align: center;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+ }
+
+ /* card */
+ .row{ 
+    display:flex;
+    align-items: center;
+    justify-content: center;
+ }
+ .listing-card{
+    border: none !important;
+    margin-bottom: 2rem;
+ }
+
+ .card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+ }
+
+ .card-body{
+    padding: 0 !important;
+ }
+ .card-text p{
+    font-weight: 400 !important;
+ }
+ .listing-link{
+    text-decoration: none;
+ }
+
+ .card-img-overlay{
+    opacity: 0;
+ }
+ .card-img-overlay:hover {
+    opacity: 0.2;
+    background-color: white;
+    
+
+ }
+/* new */
+ .add-btn{
+    background-color: #001A23 !important ;
+ }
+/* edit */
+ .edit-btn{
+    background-color: #001A23 !important ;
+ }
+
+ /* show */
+ .show-img{
+    height: 30vh;
+ }
+
+ .btns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+
+ .show-card{
+    padding-left:0 ;
+    padding-right: 0;
+ }
+ .review-card{
+    background-color: white;
+     margin-bottom: 2rem;
+    border: 1px solid rgb(82, 79, 79);
+      border-radius: 1rem !important;
+ }
+ .review-row{
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    
+   
+ }
+ .review-card-body{
+    margin-left: 1rem;
+ 
+ }
